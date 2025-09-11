@@ -46,12 +46,22 @@ Here are samples of SAS codes for the analysis of EV. Start by running the SAS c
 
 
 
-Dataset for analysis should contain (each observation is a test):
-	- ID for each subjects
-	- Date of vaccination
-	- Date of the test
-	- Test result (positive or negative)
-	- Categorical variable for the exposure variable (vaccination status)
-	- Categorical variable (1:case or 0:control) for the outcome variable 
-	- Adjustment variables of interest for the study (all which were categorical variables) used were: AGE_TEST SX REG QuintMat QuintSoc  N_COMORB  PROFESSION str 
+1. The dataset for analysis should contain the following (each observation is a test):
+
+   - ID for each subject  
+   - Date of vaccination  
+   - Date of the test  
+   - Test result (positive or negative)  
+   - Categorical variable for the exposure variable (vaccination status)  
+   - Categorical variable (1: case or 0: control) for the outcome variable  
+   - Adjustment variables of interest for the study (all categorical):
+
+     - `AGE_TEST`  
+     - `SX`  
+     - `REG`  
+     - `QuintMat`  
+     - `QuintSoc`  
+     - `N_COMORB`  
+     - `PROFESSION`  
+     - `str`
 

@@ -17,6 +17,7 @@ Title: Effectiveness of COVID-19 vaccination and prior infections to reduce long
 |-----------------------|--------------------------------|
 | Jonathan Phimmasone   | jonathan.phimasone@inspq.qc.ca |
 | Sara Carazo Perez     | sara.carazo@inspq.qc.ca        |
+| Manale Ouakki         | manale.ouakki@inspq.qc.ca      |
 
 ---
 

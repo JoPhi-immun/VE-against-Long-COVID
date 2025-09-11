@@ -53,14 +53,6 @@ The dataset for analysis should contain the following (each observation is a tes
    - Test result (positive or negative)  
    - Categorical variable for the exposure variable (vaccination status)  
    - Categorical variable (1: case or 0: control) for the outcome variable  
-   - Adjustment variables of interest for the study (all categorical):
+   - Adjustment variables of interest for the study (all categorical): AGE_TEST SX REG QuintMat QuintSoc  N_COMORB  PROFESSION str 
 
-     - `AGE_TEST`  
-     - `SX`  
-     - `REG`  
-     - `QuintMat`  
-     - `QuintSoc`  
-     - `N_COMORB`  
-     - `PROFESSION`  
-     - `str`
-
+  

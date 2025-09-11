@@ -32,13 +32,7 @@ The code is written in SAS and designed to run in a [Base SAS / SAS Enterprise G
 - Input data format: [ SAS datasets]
 
 
-Here are samples of SAS codes for the analysis of EV:
-	-  1_Macro_sample_and_combine (Density sampling).sas
-	-  2_macro_an_density_sampling.sas
-	-  3_SAS_code_sample.sas
-
-
-Start by running the SAS codes in the order intended: 
+Here are samples of SAS codes for the analysis of EV. Start by running the SAS codes in the order intended: 
 
 **1_Macro_sample_and_combine (Density sampling).sas**  
    Contains the code required for the sampling.

@@ -46,8 +46,7 @@ Here are samples of SAS codes for the analysis of EV. Start by running the SAS c
 
 
 
-1. The dataset for analysis should contain the following (each observation is a test):
-
+The dataset for analysis should contain the following (each observation is a test):
    - ID for each subject  
    - Date of vaccination  
    - Date of the test  

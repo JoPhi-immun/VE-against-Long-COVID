@@ -1,0 +1,73 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA DAT_ANALYSIS_P1P2
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote DAT_ANALYSIS_P1P2 (10 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA BD_CAS
+
+
+NOTE: Read 10 rows from DAT_ANALYSIS_P1P2.
+NOTE: Wrote BD_CAS (4 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA BD_TEMOIN
+
+
+NOTE: Read 10 rows from DAT_ANALYSIS_P1P2.
+NOTE: Wrote BD_TEMOIN (6 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table cases_and_controls_per_period created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=cases_and_controls_per_period
+
+NOTE: PROC PRINT completed: 3 observations printed, 4 variables
+NOTE: PROC SORT data=BD_TEMOIN
+
+NOTE: Read 6 rows from BD_TEMOIN.
+NOTE: Wrote BD_TEMOIN (6 rows, 14 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA BD_samp_TN
+
+
+NOTE: Read 6 rows from BD_TEMOIN.
+NOTE: Wrote BD_samp_TN (6 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA an_ds_tot
+
+
+NOTE: Read 4 rows from BD_CAS.
+NOTE: Read 10 rows from BD_samp_TN.
+NOTE: Wrote an_ds_tot (10 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_exposure_variable_response_variable.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=an_ds_tot
+
+NOTE: Read 10 rows from an_ds_tot.
+NOTE: Wrote ORDRE (10 rows, 14 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC TABULATE
+NOTE: PROC LOGISTIC data=an_ds_tot
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: ODS plot written: logistic_oddsratio.spec.json
+NOTE: PROC LOGISTIC ODS Graphics generated.
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_an_density_sampling_estimation",
+  "source_file": "2_macro_an_density_sampling.sas",
+  "source_blob_sha": "0973d842e7380eb475cb8a9073fa20d5366a6c25",
+  "source_commit": "00f0d5761429e4919989d53ebb50a268f01b7180",
+  "notes": "Adapted from the %an_density_sampling macro: builds the case/control PROC SQL summary table, combines cases with controls, and runs the CLASS/STRATA/MODEL/ODDSRATIO conditional PROC LOGISTIC exactly as authored, against a small hand-built mock analysis dataset (LIBNAME-sourced data in the original). The macro's own SAMPSIZE derivation assignment and its ODS OUTPUT OddsRatiosWald= capture are both currently blocked by Jenner gaps discovered while building this bundle (regression tests filed upstream); this bundle keeps the PROC SQL num_cases/num_controls/max_controls_per_case computation and the PROC LOGISTIC statements unmodified and prints their listings directly instead of capturing them into the two follow-on derived tables."
+}

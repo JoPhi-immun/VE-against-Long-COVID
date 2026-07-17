@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_period_derivation",
+  "source_file": "3_SAS_code_sample.sas",
+  "source_blob_sha": "f44fcafecd5c55842f98174155353a7d97df96b9",
+  "source_commit": "00f0d5761429e4919989d53ebb50a268f01b7180",
+  "notes": "Adapted from the sample driver script: the epi_week -> PERIODE_2W / period_full grouping arithmetic and the period-window filter are the author's exact DATA step logic, unmodified. LIBNAME DAT (originally a local path via %LET REP=...) is concatenated onto WORK instead, and DAT.DAT_ANALYSIS is a small hand-built mock dataset in place of the linked administrative health-data extract. Includes a PROC FREQ crosstab of the derived period against exposure for a bit of extra signal on the output."
+}

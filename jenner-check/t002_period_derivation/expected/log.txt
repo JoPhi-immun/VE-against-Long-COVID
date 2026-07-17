@@ -1,0 +1,39 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: Library DAT uses 1 concatenated paths.
+NOTE: DATA DAT.DAT_ANALYSIS
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote DAT.DAT_ANALYSIS (10 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA DAT_ANALYSIS_NEW
+
+
+NOTE: Read 10 rows from DAT.DAT_ANALYSIS.
+NOTE: Wrote DAT_ANALYSIS_NEW (10 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA DAT_ANALYSIS_P1P2
+
+
+NOTE: Read 10 rows from DAT_ANALYSIS_NEW.
+NOTE: Wrote DAT_ANALYSIS_P1P2 (5 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=DAT_ANALYSIS_NEW
+
+NOTE: PROC PRINT completed: 10 observations printed, 8 variables
+NOTE: PROC PRINT data=DAT_ANALYSIS_P1P2
+
+NOTE: PROC PRINT completed: 5 observations printed, 8 variables
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_periode_2w_exposure_variable.spec.json
+NOTE: PROC FREQ statement used.
+

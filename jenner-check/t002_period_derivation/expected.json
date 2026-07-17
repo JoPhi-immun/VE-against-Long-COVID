@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-07-17T01:34:00Z",
+  "_captured_run_id": "r_b39c7dcb0d254679a18d8bf2964ef9db",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote DAT.DAT_ANALYSIS (10 rows, 3 columns).",
+    "NOTE: Wrote DAT_ANALYSIS_NEW (10 rows, 8 columns).",
+    "NOTE: Wrote DAT_ANALYSIS_P1P2 (5 rows, 8 columns).",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
